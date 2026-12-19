@@ -1,0 +1,28 @@
+name: "RustMCP-Guard — Zero-Cloud MCP Security & AI DLP Firewall"
+description: "100% Pure Rust Shadow-MCP configuration auditor, SHA-256 tool-poisoning pin checker, and AI secret redaction gate."
+author: "BahaTech Software LLC"
+branding:
+  icon: "shield"
+  color: "green"
+inputs:
+  config_file:
+    description: "Optional path to an MCP configuration JSON file to audit (e.g. .mcp.json)."
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - name: Build & Run RustMCP-Guard Audit
+      shell: bash
+      run: |
+        cargo build --release --manifest-path "${{ github.action_path }}/Cargo.toml"
+        BIN="${{ github.action_path }}/target/release/rustmcp-guard"
+        echo "### 🦀 RustMCP-Guard Security Audit" >> "$GITHUB_STEP_SUMMARY"
+        echo '```text' >> "$GITHUB_STEP_SUMMARY"
+        if [ -n "${{ inputs.config_file }}" ] && [ -f "${{ inputs.config_file }}" ]; then
+          "$BIN" audit --file "${{ inputs.config_file }}" | tee -a "$GITHUB_STEP_SUMMARY"
+        else
+          "$BIN" audit | tee -a "$GITHUB_STEP_SUMMARY"
+        fi
+        echo '```' >> "$GITHUB_STEP_SUMMARY"
+        echo "Enterprise Executive Reports & Lifetime Studio: [omni.bahatechsoftware.com](https://omni.bahatechsoftware.com/rustmcp-guard-agent-firewall.html)" >> "$GITHUB_STEP_SUMMARY"
