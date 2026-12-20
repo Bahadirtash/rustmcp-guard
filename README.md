@@ -76,3 +76,17 @@ You can browse `rustmcp-guard`'s exported MCP tool schemas, check its quality sc
 ## License
 
 MIT © [BahaTech Software LLC](https://omni.bahatechsoftware.com/)
+
+<!-- BAHATECH-ECOSYSTEM-START -->
+
+## Official Packages, Extensions & Pro License
+
+- **crates.io (100% Pure Rust CLI):** `cargo install rustmcp-guard` — [https://crates.io/crates/rustmcp-guard](https://crates.io/crates/rustmcp-guard)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/rustmcp-guard](https://glama.ai/mcp/servers/@Bahadirtash/rustmcp-guard)
+- **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/rustmcp-guard-ai-secret-scrubb/](https://addons.mozilla.org/en-US/firefox/addon/rustmcp-guard-ai-secret-scrubb/)
+- **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/extension/bahatech/rustmcp-guard-dlp](https://open-vsx.org/extension/bahatech/rustmcp-guard-dlp)
+- **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
+- **Interactive Compliance Guide:** [https://omni.bahatechsoftware.com/guides/mcp-server-dlp-firewall-tool-poisoning-guide.html](https://omni.bahatechsoftware.com/guides/mcp-server-dlp-firewall-tool-poisoning-guide.html)
+- **Instant Pro / Master Pass License (Polar.sh — Card / Apple Pay / Google Pay):** [Buy via Polar.sh](https://buy.polar.sh/polar_cl_XF9icyiOymIzSD1im28evWvrqlnvDuqpVdLy90FewZT) • [All 15 Suites Storefront](https://omni.bahatechsoftware.com)
+
+<!-- BAHATECH-ECOSYSTEM-END -->
