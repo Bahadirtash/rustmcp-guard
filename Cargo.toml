@@ -9,6 +9,7 @@ description = "100% Rust zero-cloud MCP security server, stdio DLP firewall prox
 authors = ["BahaTech Software LLC <admin@bahatechsoftware.com>"]
 repository = "https://github.com/Bahadirtash/rustmcp-guard"
 homepage = "https://omni.bahatechsoftware.com/rustmcp-guard-agent-firewall.html"
+readme = "README.md"
 keywords = ["mcp", "security", "ai-agents", "dlp", "firewall"]
 categories = ["command-line-utilities", "development-tools"]
 
